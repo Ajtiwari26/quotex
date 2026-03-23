@@ -1,1 +1,4 @@
-venv/
+__pycache__/
+quotex_profile/
+*.env
+requirements.txt
