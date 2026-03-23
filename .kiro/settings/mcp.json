@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ],
+      "env": {
+        "BROWSER_WS_ENDPOINT": "http://127.0.0.1:9222"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

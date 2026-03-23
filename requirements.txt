@@ -1,0 +1,8 @@
+websockets==12.0
+selenium==4.36.0
+undetected-chromedriver==3.5.5
+pandas>=2.0.0
+ta>=0.11.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+requests>=2.25.0
